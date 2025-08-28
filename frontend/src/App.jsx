@@ -7,15 +7,15 @@ export default function App() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    axios.get('http://localhost:4000/api/earthquakes')
+    axios.get('https://earthquakevisualizer-flxc--4000--96435430.local-credentialless.webcontainer.io/api/earthquakes')
       .then(res => setEarthquakes(res.data))
       .finally(() => setLoading(false));
   }, []);
 
   const handleSync = async () => {
     setLoading(true);
-    await axios.get('http://localhost:4000/api/earthquakes/sync');
-    const { data } = await axios.get('http://localhost:4000/api/earthquakes');
+    await axios.get('https://earthquakevisualizer-flxc--4000--96435430.local-credentialless.webcontainer.io/api/earthquakes/sync');
+    const { data } = await axios.get('https://earthquakevisualizer-flxc--4000--96435430.local-credentialless.webcontainer.io/api/earthquakes');
     setEarthquakes(data);
     setLoading(false);
   };
