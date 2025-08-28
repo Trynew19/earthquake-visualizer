@@ -9,7 +9,6 @@ const app = express();
 const PORT = process.env.PORT || 4000;
 const MONGO_URL = process.env.MONGO_URL;
 
-const cors = require("cors");
 
 const allowedOrigins = [
   "https://earthquakevisualizer-flxc--5173--96435430.local-credentialless.webcontainer.io",
